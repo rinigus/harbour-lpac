@@ -1,0 +1,14 @@
+#!/bin/sh
+
+# Source site-local lpac configuration snippets before starting the real binary.
+# Files are read in shell glob order.
+if [ -d /etc/lpac ]; then
+    set -a
+    for conf in /etc/lpac/*.conf; do
+        [ -f "$conf" ] || continue
+        . "$conf"
+    done
+    set +a
+fi
+
+exec /usr/libexec/lpac/lpac "$@"
