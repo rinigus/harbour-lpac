@@ -1,7 +1,7 @@
 Name: lpac
 
 Summary: C-based eUICC LPA Local Profile Assistant Client (GSMA RSP)
-Version: 2.3.0
+Version: 2.3.0+git1
 Release: 2
 License: MIT
 URL: https://github.com/estkme-group/lpac
@@ -31,7 +31,7 @@ for eSIM/eUICC management. Supports ES8/ES9/ES10/ES11, PCSC and gbinder.
 Upstream repositories:
 - https://github.com/estkme-group/lpac
 - https://github.com/juanro49/lpac (with SailfishOS fixes and rpm build)
-- https://github.com/sailfishos-chum/lpac (based on juanro49's packaging and wrapper script)
+- https://github.com/sailfishos-chum/lpac (based on juanro49's packaging, adding wrapper script and following upstream)
 
 %package devel
 Summary: Development files for LPAC
